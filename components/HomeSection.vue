@@ -14,6 +14,20 @@
                         Unfollowers Tracker is the safest way to find out who unfollowed you on Instagram.
                     </h2>
 
+                    <!-- Aviso anti-fraude / 100% gratis -->
+                    <div class="free-notice d-flex flex-column align-center mt-4 mt-md-5">
+                        <v-chip
+                            color="green-darken-1"
+                            variant="flat"
+                            size="small"
+                            class="font-weight-bold free-chip"
+                        >
+                            <v-icon :icon="mdiShieldCheck" start size="16" />
+                            100% free. No payments, no subscriptions.
+                        </v-chip>
+                        
+                    </div>
+
                     <v-sheet class="d-flex flex-md-row flex-column justify-center bg-grey-lighten-4 ga-3 ga-md-5">
                         <v-btn variant="elevated" href="/results" class="mt-5 mt-md-10 mx-center" color="pink">
                             <!-- <svg-icon class="mr-2" style="color: white;" type="mdi" :path="mdiAccountRemove"></svg-icon> -->
@@ -51,7 +65,9 @@
 
 <script setup>
 // import SvgIcon from '@jamescoyle/vue-icon';
-import { mdiAccountRemove, mdiAccountClock } from '@mdi/js';
+import { mdiAccountRemove, mdiAccountClock, mdiShieldCheck } from '@mdi/js';
+
+const siteHost = 'UnfollowersTracker.com';
 
 //import imgHome from '../assets/hero.png';
 
@@ -84,5 +100,14 @@ import { mdiAccountRemove, mdiAccountClock } from '@mdi/js';
     max-width: 120rem;
     margin: 0 auto;
     background-color: transparent;
+}
+
+.free-chip {
+    letter-spacing: 0.2px;
+}
+
+.free-notice-text {
+    max-width: 34rem;
+    line-height: 1.4;
 }
 </style>
